@@ -42,7 +42,7 @@ window.VYUNOX_DEFAULTS = {
     location: "earth",
     status: "open for work",
     skills: "editorial · identity · web",
-    email: "hello@vyunox.com",
+    email: "vyunox125@gmail.com",
     links: [
       { label: "IG", url: "#" },
       { label: "GH", url: "#" },
@@ -81,6 +81,16 @@ window.VYUNOX_DEFAULTS = {
       image: "",
       fields: { Brand: "Vyunox", Type: "Audio", Runs: "In-browser", AI: "On-device" },
       href: "captions.html"
+    }
+      {
+      id: "Clean",
+      badge: "Tool / 03",
+      title: "Clean Pro",
+      logo: "CL",
+      desc: "Offline Audio Enchancer - Filter and Put Effects on audio entirely in your browser. Nothing is uploaded.",
+      image: "",
+      fields: { Brand: "Vyunox", Type: "Audio", Runs: "In-browser", AI: "On-device" },
+      href: "clean-pro.html"
     }
   ]
 };
