@@ -81,7 +81,7 @@ window.VYUNOX_DEFAULTS = {
       image: "",
       fields: { Brand: "Vyunox", Type: "Audio", Runs: "In-browser", AI: "On-device" },
       href: "captions.html"
-    }
+    },
       {
       id: "Clean",
       badge: "Tool / 03",
