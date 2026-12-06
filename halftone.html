@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Halftone · VYUNOX®</title>
+  <meta name="description" content="Turn any image into a printed halftone. Runs entirely in your browser: no uploads, no AI.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=Instrument+Serif:ital@0;1&family=Caveat:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-head">
+    <div class="wrap">
+      <a class="logo" href="index.html">VYUNOX<sup>®</sup></a>
+      <nav class="nav" id="nav">
+        <a href="work.html">Work</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a class="nav-cta" href="about.html#contact">Contact ↗</a>
+      </nav>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="tool-page">
+    <div class="wrap">
+      <div class="tool-head">
+        <a href="products.html">← All products</a>
+        <span class="tag tag--orange">Runs locally · No AI</span>
+      </div>
+
+      <h1 class="tool-title">Halftone<span class="tool-num">/ 01</span></h1>
+      <p class="tool-desc">Drop an image and turn it into printed dots. Everything is processed in this tab; the file never leaves your device.</p>
+
+      <div class="tool-shell">
+        <div class="tool-stage" id="stage" role="button" tabindex="0" aria-label="Upload an image">
+          <canvas id="canvas" width="900" height="620"></canvas>
+          <span class="stage-hint">Drop an image or click to upload</span>
+          <input type="file" id="file" accept="image/*" hidden>
+        </div>
+
+        <aside class="tool-panel">
+          <div class="panel-title"><span>Controls</span><span>HT / 01</span></div>
+
+          <div class="field">
+            <label for="dot">Dot size <output id="dotOut">6</output></label>
+            <input type="range" id="dot" min="4" max="14" step="1" value="6">
+          </div>
+
+          <div class="field">
+            <label for="angle">Grid angle <output id="angleOut">15°</output></label>
+            <input type="range" id="angle" min="0" max="90" step="1" value="15">
+          </div>
+
+          <div class="field">
+            <label for="contrast">Contrast <output id="contrastOut">1.2</output></label>
+            <input type="range" id="contrast" min="0.6" max="2.2" step="0.1" value="1.2">
+          </div>
+
+          <div class="field">
+            <label for="fg">Ink</label>
+            <input type="color" id="fg" value="#171310">
+          </div>
+
+          <div class="field">
+            <label for="bg">Paper</label>
+            <input type="color" id="bg" value="#f5edde">
+          </div>
+
+          <label class="check">
+            <input type="checkbox" id="invert">
+            Invert dots
+          </label>
+
+          <div class="tool-actions">
+            <button class="btn btn--wide" id="download" type="button">Download PNG ↓</button>
+            <button class="btn btn--ghost btn--wide" id="reset" type="button">Reset</button>
+          </div>
+
+          <p class="tool-note"><b>Local only.</b> Your image is processed by your browser and is never uploaded anywhere.</p>
+        </aside>
+      </div>
+
+      <div class="tool-foot">
+        <span>Tool 01 / 03</span>
+        <a href="dither.html">Next tool → Dither</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-bottom" style="padding-top:1.4rem;">
+        <span>© <span data-year>2026</span> VYUNOX®</span>
+        <span>Local tools · no AI</span>
+        <span>Made on Earth</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data/content.js"></script>
+  <script src="js/site.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/tools.js"></script>
+</body>
+</html>

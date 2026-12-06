@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VYUNOX® · Designer &amp; Builder</title>
+  <meta name="description" content="VYUNOX® is a designer and builder. Loud identities, editorial work and small web things. Based on Earth, open for work.">
+  <meta property="og:title" content="VYUNOX® · Designer & Builder">
+  <meta property="og:description" content="Designer and builder making loud things. No AI needed.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=Instrument+Serif:ital@0;1&family=Caveat:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <main>
+    <!-- ============ HERO · orange film portrait ============ -->
+    <section class="hero-face" aria-label="Portrait and information">
+      <div class="film-vignette" aria-hidden="true"></div>
+      <div class="film-grain" aria-hidden="true"></div>
+
+      <div class="face-stage">
+        <h1 class="face-name" data-drag="name"><span data-bind="profile.name">VYUNOX</span><sup>®</sup></h1>
+        <p class="face-role" data-bind="profile.role" data-drag="role">designer &amp; builder.</p>
+
+        <figure class="film-frame" data-drag="portrait">
+          <!-- EDIT: your face image. Save your photo as assets/me.png -->
+          <img src="assets/me.png" data-bind-src="profile.portrait" alt="Portrait of Vyunox" onerror="this.onerror=null;this.src='assets/face-placeholder.svg';">
+        </figure>
+
+        <span class="face-tag face-tag--earth" data-drag="tag-earth">* based / <span data-bind="profile.location">earth</span></span>
+        <span class="face-tag face-tag--open" data-drag="tag-open">* status / <span data-bind="profile.status">open for work</span></span>
+        <span class="face-tag face-tag--skills" data-drag="tag-skills">* skills / <span data-bind="profile.skills">editorial · identity · web</span></span>
+        <span class="face-tag face-tag--noai" data-drag="tag-noai">* no ai needed</span>
+        <span class="face-tag face-tag--links" data-drag="tag-links">* <span data-links><a href="#">IG ↗</a> <a href="#">GH ↗</a> <a href="#">X ↗</a></span></span>
+        <span class="face-tag face-tag--email" data-drag="tag-email">* <a href="mailto:hello@vyunox.com" data-mail data-mail-text>hello@vyunox.com</a></span>
+        <span class="face-tag face-tag--ss" data-drag="tag-ss">* SS26 / 09:38</span>
+        <span class="face-tag face-tag--vert" data-drag="tag-archive">* VYUNOX® ARCHIVE</span>
+        <span class="face-tag face-tag--fig" data-drag="tag-fig">* fig. 001</span>
+
+        <span class="face-cross face-cross--a" aria-hidden="true" data-drag="cross-a">✳</span>
+        <span class="face-cross face-cross--b" aria-hidden="true" data-drag="cross-b">+</span>
+        <span class="face-cross face-cross--c" aria-hidden="true" data-drag="cross-c">✳</span>
+
+        <span class="face-corner face-corner--tl" data-drag="corner-tl">▸ 001</span>
+        <span class="face-corner face-corner--tr" data-drag="corner-tr">EST. 2026</span>
+        <span class="face-corner face-corner--bl" data-drag="corner-bl">35 MM / FILM GRAIN</span>
+        <span class="face-corner face-corner--br" data-drag="corner-br">09/38</span>
+      </div>
+    </section>
+
+    <!-- ============ PASS CARD ============ -->
+    <section class="pass-section" aria-label="VYUNOX pass card">
+      <div class="wrap">
+        <div class="pass-scene" data-drag="pass-scene">
+          <div class="pass-scene-meta pass-scene-meta--tl" aria-hidden="true" data-drag="scene-meta-tl">
+            <span>VYUNOX®</span>
+            <span>SS26 / MAX VISUAL 08</span>
+            <span>ADV HYPOTHETICAL</span>
+          </div>
+          <div class="pass-scene-meta pass-scene-meta--tr" aria-hidden="true" data-drag="scene-meta-tr">
+            <span>VYUNOX</span>
+            <span>ALL RIGHTS RESERVED · EARTH</span>
+          </div>
+
+          <span class="annotation annotation--a" aria-hidden="true" data-drag="ann-a">a. Portrait</span>
+          <span class="annotation annotation--b" aria-hidden="true" data-drag="ann-b">b. Description</span>
+          <span class="annotation annotation--c" aria-hidden="true" data-drag="ann-c">c. Logo</span>
+          <span class="annotation annotation--d" aria-hidden="true" data-drag="ann-d">d. Material: Paper</span>
+          <span class="annotation annotation--e" aria-hidden="true" data-drag="ann-e">e. Text</span>
+          <span class="annotation annotation--f" aria-hidden="true" data-drag="ann-f">f. Text</span>
+          <span class="annotation annotation--g" aria-hidden="true" data-drag="ann-g">g. Symbols</span>
+          <span class="annotation annotation--h" aria-hidden="true" data-drag="ann-h">h. Codes</span>
+
+          <article class="passport" data-drag="pass-card">
+            <div class="passport-grid">
+
+              <!-- portrait column -->
+              <div class="passport-portrait" data-drag="pc-portrait">
+                <span class="passport-vertical" data-drag="pc-portrait-label">Portrait</span>
+                <figure class="passport-photo" data-drag="pc-photo">
+                  <!-- EDIT: replace with your portrait -->
+                  <img src="assets/me.png" alt="Portrait of Vyunox" onerror="this.onerror=null;this.src='assets/face-placeholder.svg';">
+                </figure>
+                <div class="passport-look" data-drag="pc-look">
+                  <span class="passport-look-title">* Look <b>(01)</b> *</span>
+                  <span class="passport-qr" aria-hidden="true" data-drag="pc-qr"></span>
+                </div>
+              </div>
+
+              <!-- info column -->
+              <div class="passport-info">
+                <div class="passport-title-row" data-drag="pc-title">
+                  <h2 class="passport-title" data-drag="pc-title-text">Pass Card</h2>
+                  <span class="passport-stamp" aria-hidden="true" data-drag="pc-stamp">VY</span>
+                </div>
+                <p class="passport-code" data-drag="pc-code">Card code: VY-2026-001 / Vyunox</p>
+
+                <dl class="passport-fields" data-drag="pc-fields">
+                  <div><dt>Brand:</dt><dd data-text="pass.brand">Vyunox</dd></div>
+                  <div><dt>Season:</dt><dd data-text="pass.season">SS2026</dd></div>
+                  <div><dt>Style:</dt><dd data-text="pass.style">09/38</dd></div>
+                  <div><dt>Type:</dt><dd data-text="pass.type">Excl.Pass</dd></div>
+                </dl>
+
+                <div class="passport-sign" data-drag="pc-sign">
+                  <span class="passport-signature">Vyunox</span>
+                  <svg class="passport-scribble" viewBox="0 0 120 20" aria-hidden="true">
+                    <path d="M2 12 C 20 2, 30 18, 45 8 S 70 2, 82 12 S 105 16, 118 6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                  </svg>
+                  <span class="passport-sign-small">a-b</span>
+                </div>
+
+                <div class="passport-bottom" data-drag="pc-symbols">
+                  <span class="passport-symbols" aria-hidden="true">© ® ™ ✳</span>
+                  <span class="passport-symbols" aria-hidden="true">⌘ ✦</span>
+                </div>
+              </div>
+
+              <!-- side column -->
+              <div class="passport-side" aria-hidden="true" data-drag="pc-side">
+                <span class="passport-vertical" data-drag="pc-side-label">About This</span>
+                <div class="passport-figure">
+                  <span class="passport-figure-head"></span>
+                  <span class="passport-figure-body"></span>
+                </div>
+                <span class="passport-index" data-drag="pc-index">09/38</span>
+              </div>
+
+            </div>
+          </article>
+
+          <span class="pass-scene-index" aria-hidden="true" data-drag="scene-index">09/38</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TICKER ============ -->
+    <div class="ticker" aria-hidden="true" data-drag="ticker">
+      <div class="ticker-track" data-ticker>
+        <span>VYUNOX®</span><span>✦</span>
+        <span>Designer / Builder</span><span>✦</span>
+        <span>Open for work</span><span>✦</span>
+        <span>Loud by default</span><span>✦</span>
+        <span>No AI needed</span><span>✦</span>
+      </div>
+    </div>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-num">01</span>
+          <h2 class="sec-title">Projects</h2>
+          <a class="sec-link" href="products.html">All products ↗</a>
+        </div>
+
+        <div class="pass-grid pass-grid--single">
+          <a class="pass-card reveal" href="captions/" data-drag="project-captions">
+            <div class="pass-top">
+              <div>
+                <p class="pass-badge">Project / 01</p>
+                <h3 class="pass-title">Captions</h3>
+              </div>
+              <span class="pass-logo">CC</span>
+            </div>
+            <p class="pass-desc">Offline subtitles for Indian languages - transcribes, translates and romanizes audio entirely in your browser. Nothing is uploaded.</p>
+            <dl class="pass-fields">
+              <div><dt>Type</dt><dd>Audio</dd></div>
+              <div><dt>Runs</dt><dd>In-browser</dd></div>
+              <div><dt>Model</dt><dd>On-device</dd></div>
+              <div><dt>Uploads</dt><dd>None</dd></div>
+            </dl>
+            <div class="pass-bottom">
+              <span class="mono-label">VYUNOX®</span>
+              <span class="pass-open">Open ↗</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MY INFO ============ -->
+    <section class="section" id="about">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-num" data-drag="about-sec-num">02</span>
+          <h2 class="sec-title" data-drag="about-sec-title" data-text="home.aboutTitle">About me</h2>
+          <a class="sec-link" href="about.html" data-drag="about-sec-link">Full bio ↗</a>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy" data-drag="about-copy">
+            <p class="mono-label">The short version</p>
+            <h3 class="about-title" data-drag="about-title"><span data-text="home.aboutHi">Hi, I'm</span> <em><span data-bind="profile.name">Vyunox</span>.</em></h3>
+
+            <!-- EDIT: replace these paragraphs with your own bio -->
+            <div data-bio>
+              <p>I'm a designer and builder based on Earth. I make loud editorial work, identities and small web things. I like work that looks printed, stamped and handed to you in person, and tools that open instantly and do one job well.</p>
+              <p>When I'm not designing, I'm probably poking at type, collecting references, or making something that doesn't need to exist but should.</p>
+            </div>
+          </div>
+
+          <aside class="about-side" data-drag="about-side">
+            <p class="mono-label">Details</p>
+            <dl class="facts" data-facts data-drag="about-facts">
+              <div><dt>Role</dt><dd>Designer / builder</dd></div>
+              <div><dt>Focus</dt><dd>Editorial, identity, web</dd></div>
+              <div><dt>Based</dt><dd>Earth</dd></div>
+              <div><dt>Status</dt><dd>Open for work</dd></div>
+            </dl>
+            <a class="btn" href="mailto:hello@vyunox.com" data-drag="about-btn">Say hi ↗</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-cta" data-drag="foot-cta">
+        <p><span data-text="footer.cta1">Make something</span><br><em data-text="footer.cta2">loud.</em></p>
+        <a class="btn btn--light" href="mailto:hello@vyunox.com">hello@vyunox.com ↗</a>
+      </div>
+      <div class="foot-grid">
+        <div class="foot-links" data-drag="foot-links">
+          <a href="work.html">Work</a>
+          <a href="products.html">Products</a>
+          <a href="about.html">About</a>
+          <a href="mailto:hello@vyunox.com">Email</a>
+          <a href="#" aria-label="Instagram">IG</a>
+        </div>
+        <div class="foot-note" data-drag="foot-note">
+          <p><span data-text="footer.note1">Design &amp; code by VYUNOX.</span><br><span data-text="footer.note2">No cookies, no AI, no nonsense.</span></p>
+        </div>
+      </div>
+      <div class="foot-bottom" data-drag="foot-bottom">
+        <span>© <span data-year>2026</span> VYUNOX®</span>
+        <span>Hosted on GitHub Pages</span>
+        <span>Made on Earth</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data/content.js"></script>
+  <script src="js/site.js"></script>
+  <script src="js/vendor/jsbarcode.min.js"></script>
+  <script src="js/barcode.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/layout-edit.js"></script>
+</body>
+</html>

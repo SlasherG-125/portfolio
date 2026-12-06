@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Products · VYUNOX®</title>
+  <meta name="description" content="Client-side tools by VYUNOX®. They open in your browser and run on your device. No uploads, no accounts.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=Instrument+Serif:ital@0;1&family=Caveat:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-head">
+    <div class="wrap">
+      <a class="logo" href="index.html">VYUNOX<sup>®</sup></a>
+      <nav class="nav" id="nav">
+        <a href="work.html">Work</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a class="nav-cta" href="about.html#contact">Contact ↗</a>
+      </nav>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="wrap">
+        <h1 class="page-title">The <em data-text="products.titleEm">tool</em>shed</h1>
+        <div class="page-sub">
+          <span data-text="products.sub">Small products that open right here in the site.</span>
+          <span>03 tools / all free to use</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track" data-ticker>
+        <span>No accounts</span><span>✦</span>
+        <span>No uploads</span><span>✦</span>
+        <span>No AI</span><span>✦</span>
+        <span>No waiting</span><span>✦</span>
+        <span>Runs on your device</span><span>✦</span>
+        <span>VYUNOX®</span><span>✦</span>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-num">01</span>
+          <h2 class="sec-title" data-text="products.gridTitle">Products</h2>
+          <span class="sec-link">Pick one</span>
+        </div>
+
+        <div class="pass-grid" data-products></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-num">02</span>
+          <h2 class="sec-title" data-text="products.howTitle">How it works</h2>
+        </div>
+        <div class="how-it-works">
+          <div class="how-step"><b>01</b>Open a tool. It loads in this same tab, like a page should.</div>
+          <div class="how-step"><b>02</b>Drop an image. It is read locally by your browser.</div>
+          <div class="how-step"><b>03</b>Play with the controls. Everything updates live.</div>
+          <div class="how-step"><b>04</b>Export the result. Nothing ever leaves your device.</div>
+        </div>
+
+        <div class="products-note" style="border-bottom:0;">
+          <div>
+            <p class="mono-label" style="margin-bottom:.5rem;" data-text="products.note1">Why local?</p>
+            <p>Half the internet is a form that uploads your file to a server just to resize it. These tools don't. They're plain HTML, CSS and JavaScript: your image is processed in memory on your machine and forgotten when you close the tab.</p>
+          </div>
+          <div>
+            <p class="mono-label" style="margin-bottom:.5rem;" data-text="products.note2">Can I use the results?</p>
+            <p>Yes. Whatever you make with these tools is yours: posters, textures, palettes, album covers, weird wallpapers. Credit is nice, not required. A link back is even nicer.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-cta">
+        <p><span data-text="footer.cta1">Make something</span><br><em data-text="footer.cta2">loud.</em></p>
+        <a class="btn btn--light" href="mailto:hello@vyunox.com">hello@vyunox.com ↗</a>
+      </div>
+      <div class="foot-grid">
+        <div class="foot-links">
+          <a href="work.html">Work</a>
+          <a href="products.html">Products</a>
+          <a href="about.html">About</a>
+          <a href="mailto:hello@vyunox.com">Email</a>
+          <a href="#" aria-label="Instagram">IG</a>
+        </div>
+        <div class="foot-note">
+          <svg class="barcode" aria-hidden="true" data-barcode="VYUNOX 2026"></svg>
+          <p><span data-text="footer.note1">Design &amp; code by VYUNOX.</span><br><span data-text="footer.note2">No cookies, no AI, no nonsense.</span></p>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span data-year>2026</span> VYUNOX®</span>
+        <span>Hosted on GitHub Pages</span>
+        <span>Made on Earth</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data/content.js"></script>
+  <script src="js/site.js"></script>
+  <script src="js/vendor/jsbarcode.min.js"></script>
+  <script src="js/barcode.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
