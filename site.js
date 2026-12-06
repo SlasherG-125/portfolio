@@ -14,6 +14,29 @@
 
   function clone(o) { return JSON.parse(JSON.stringify(o)); }
   var data = stored && stored.profile ? stored : clone(defaults);
+   var SEEN_KEY = 'vyunox.seen.v1';
+(function mergeNewDefaults() {
+  if (!(stored && stored.profile)) return;
+  try {
+    var seen = null;
+    try { seen = JSON.parse(localStorage.getItem(SEEN_KEY) || 'null'); } catch (e) { seen = null; }
+    if (!Array.isArray(seen)) {
+      seen = (data.products || []).map(function (p) { return p.id; });
+    }
+    var have = (data.products || []).map(function (p) { return p.id; });
+    var changed = false;
+    (defaults.products || []).forEach(function (p) {
+      if (seen.indexOf(p.id) === -1 && have.indexOf(p.id) === -1) {
+        data.products = data.products || [];
+        data.products.push(clone(p));
+        changed = true;
+      }
+      if (seen.indexOf(p.id) === -1) seen.push(p.id);
+    });
+    localStorage.setItem(SEEN_KEY, JSON.stringify(seen));
+    if (changed) localStorage.setItem(KEY, JSON.stringify(data));
+  } catch (err) {}
+})();
 
   function esc(s) {
     return String(s == null ? '' : s)
@@ -40,6 +63,7 @@
     },
     reset: function () {
       localStorage.removeItem(KEY);
+       localStorage.removeItem(SEEN_KEY);
       location.reload();
     },
     render: render
