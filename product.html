@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product · VYUNOX®</title>
+  <meta name="description" content="Product page generated from the VYUNOX content file.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=Instrument+Serif:ital@0;1&family=Caveat:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-head">
+    <div class="wrap">
+      <a class="logo" href="index.html">VYUNOX<sup>®</sup></a>
+      <nav class="nav" id="nav">
+        <a href="work.html">Work</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a class="nav-cta" href="about.html#contact">Contact ↗</a>
+      </nav>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="mono-label" id="p-meta">Product</p>
+        <h1 class="page-title" id="p-title">Product</h1>
+        <div class="page-sub">
+          <span id="p-desc"></span>
+          <a class="sec-link" href="products.html">← All products</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="pass-grid pass-grid--single">
+          <article class="pass-card">
+            <div class="pass-top">
+              <div>
+                <p class="pass-badge" id="p-badge">Tool</p>
+                <h2 class="pass-title" id="p-title-card"></h2>
+              </div>
+              <span class="pass-logo" id="p-logo">VY</span>
+            </div>
+            <figure class="pass-media" id="p-media" hidden><img id="p-media-img" alt=""></figure>
+            <dl class="pass-fields" id="p-fields"></dl>
+            <div class="pass-bottom">
+              <svg class="barcode" id="p-barcode" aria-hidden="true"></svg>
+              <span class="mono-label">VYUNOX®</span>
+            </div>
+            <a class="btn btn--wide" id="p-cta" href="#">Open ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-bottom" style="padding-top:1.4rem;">
+        <span>© <span data-year>2026</span> VYUNOX®</span>
+        <span>Local tools · no AI</span>
+        <span>Made on Earth</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="content.js"></script>
+  <script src="site.js"></script>
+  <script>
+    (function () {
+      var id = new URLSearchParams(location.search).get('id') || decodeURIComponent(location.hash.slice(1));
+      var list = window.VYUNOX.data.products || [];
+      var p = list.filter(function (x) { return x.id === id; })[0] || list[0];
+      if (!p) {
+        document.getElementById('p-title').textContent = 'No products yet';
+        document.getElementById('p-cta').href = 'products.html';
+        document.getElementById('p-cta').textContent = 'Back to products';
+        return;
+      }
+      document.title = p.title + ' · VYUNOX®';
+      document.getElementById('p-meta').textContent = 'Product / ' + p.id;
+      document.getElementById('p-title').textContent = p.title;
+      document.getElementById('p-title-card').textContent = p.title;
+      document.getElementById('p-badge').textContent = p.badge || 'Product';
+      document.getElementById('p-desc').textContent = p.desc || '';
+      document.getElementById('p-logo').textContent = p.logo || 'VY';
+      document.getElementById('p-fields').innerHTML = Object.keys(p.fields || {}).map(function (k) {
+        return '<div><dt>' + window.VYUNOX.esc(k) + '</dt><dd>' + window.VYUNOX.esc(p.fields[k]) + '</dd></div>';
+      }).join('');
+      if (p.image) {
+        var media = document.getElementById('p-media');
+        media.hidden = false;
+        var mimg = document.getElementById('p-media-img');
+        mimg.src = p.image;
+        mimg.alt = p.title;
+      }
+      var cta = document.getElementById('p-cta');
+      if (p.href) { cta.href = p.href; cta.textContent = 'Open tool ↗'; }
+      else {
+        cta.href = 'mailto:' + (window.VYUNOX.data.profile.email || '');
+        cta.textContent = 'Ask about it ↗';
+      }
+      document.getElementById('p-barcode').setAttribute('data-barcode', String(p.id).toUpperCase());
+    })();
+  </script>
+  <script src="jsbarcode.min.js"></script>
+  <script src="barcode.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

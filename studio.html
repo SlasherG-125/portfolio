@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Studio · VYUNOX®</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=Instrument+Serif:ital@0;1&family=Caveat:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="studio.css">
+</head>
+<body class="studio-body">
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="studio-head">
+    <a class="logo" href="index.html">VYUNOX<sup>®</sup></a>
+    <span class="mono-label">Studio / hidden</span>
+    <a class="btn btn--ghost" href="index.html">Exit ↗</a>
+  </header>
+
+  <main class="studio-main">
+
+    <!-- ============ PASSPHRASE GATE ============ -->
+    <section class="studio-gate" id="gate">
+      <p class="mono-label">Private access / 00</p>
+      <h1 class="studio-title">Studio<em>.</em></h1>
+      <p class="studio-lede">Hidden edit panel for this site. Edit the profile, add products and every product gets its own page. Enter the passphrase.</p>
+
+      <form class="gate-form" id="gateForm">
+        <input type="password" id="pass" placeholder="Passphrase" autocomplete="current-password" aria-label="Passphrase">
+        <button class="btn" type="submit">Unlock</button>
+      </form>
+      <p class="gate-msg" id="gateMsg" role="status"></p>
+
+      <p class="tool-note" style="margin-top:1.6rem;">Owner access only.<br>Shortcut: <b>Ctrl + Shift + V</b></p>
+    </section>
+
+    <!-- ============ THE APP ============ -->
+    <section id="app" hidden>
+      <div class="studio-toolbar">
+        <h1 class="studio-title">Studio<em>.</em></h1>
+        <div class="studio-tabs" role="tablist">
+          <a class="studio-tab is-active" data-tab="profile" href="#profile" role="tab" aria-selected="true">Profile</a>
+          <a class="studio-tab" data-tab="products" href="#products" role="tab" aria-selected="false">Products</a>
+          <a class="studio-tab" data-tab="text" href="#text" role="tab" aria-selected="false">Text</a>
+          <a class="studio-tab" data-tab="settings" href="#settings" role="tab" aria-selected="false">Settings</a>
+        </div>
+      </div>
+
+      <!-- profile -->
+      <form class="studio-panel" id="panel-profile" data-panel>
+        <div class="panel-title"><span>Profile</span><span>Shown around the site</span></div>
+        <div class="studio-grid">
+          <label class="field"><span class="field-label">Name</span><input id="prof-name"></label>
+          <label class="field"><span class="field-label">Role line</span><input id="prof-role"></label>
+          <label class="field"><span class="field-label">Location</span><input id="prof-location"></label>
+          <label class="field"><span class="field-label">Status</span><input id="prof-status"></label>
+          <label class="field"><span class="field-label">Skills</span><input id="prof-skills"></label>
+          <label class="field"><span class="field-label">Email</span><input id="prof-email" type="email"></label>
+          <label class="field"><span class="field-label">Accent colour</span><input id="prof-accent" type="color" value="#f2542d"></label>
+        </div>
+        <div class="preset-row" aria-label="Accent presets">
+          <button type="button" class="preset" data-accent="#f2542d" style="--c:#f2542d" aria-label="Orange"></button>
+          <button type="button" class="preset" data-accent="#b5231d" style="--c:#b5231d" aria-label="Red"></button>
+          <button type="button" class="preset" data-accent="#8b9bb0" style="--c:#8b9bb0" aria-label="Blue"></button>
+          <button type="button" class="preset" data-accent="#d9a520" style="--c:#d9a520" aria-label="Yellow"></button>
+          <button type="button" class="preset" data-accent="#171310" style="--c:#171310" aria-label="Ink"></button>
+        </div>
+        <div class="media-field">
+          <span class="field-label">Portrait image</span>
+          <div class="media-preview" id="portraitPreview"></div>
+          <label class="btn btn--ghost">Upload… <input type="file" id="portraitFile" accept="image/*" hidden></label>
+          <button class="btn btn--ghost" type="button" id="portraitClear">Remove</button>
+        </div>
+        <label class="field"><span class="field-label">Links (one per line: Label|url)</span><textarea id="prof-links" rows="3"></textarea></label>
+        <label class="field"><span class="field-label">Bio (one paragraph per line)</span><textarea id="prof-bio" rows="5"></textarea></label>
+        <label class="field"><span class="field-label">Facts (one per line: Label|value)</span><textarea id="prof-facts" rows="5"></textarea></label>
+        <div class="studio-actions">
+          <button class="btn" type="button" id="saveProfile">Save profile</button>
+          <a class="btn btn--ghost" href="index.html" target="_blank" rel="noopener">Preview site ↗</a>
+        </div>
+      </form>
+
+      <!-- products -->
+      <div class="studio-panel" id="panel-products" data-panel hidden>
+        <div class="studio-split">
+          <div class="product-list">
+            <div class="panel-title"><span>Products</span><button class="btn btn--ghost" id="newProduct" type="button">+ New</button></div>
+            <ul class="product-list-items" id="productList"></ul>
+          </div>
+
+          <form class="product-form" id="productForm">
+            <div class="panel-title"><span>Edit product</span><span id="productIndex">-</span></div>
+            <div class="studio-grid">
+              <label class="field"><span class="field-label">ID / slug</span><input id="p-id"></label>
+              <label class="field"><span class="field-label">Badge</span><input id="p-badge"></label>
+              <label class="field"><span class="field-label">Title</span><input id="p-title"></label>
+              <label class="field"><span class="field-label">Logo (2 letters)</span><input id="p-logo" maxlength="3"></label>
+            </div>
+            <label class="field"><span class="field-label">Description</span><textarea id="p-desc" rows="3"></textarea></label>
+            <label class="field"><span class="field-label">Fields (one per line: Label|value)</span><textarea id="p-fields" rows="4"></textarea></label>
+            <label class="field"><span class="field-label">Open link (blank = automatic page)</span><input id="p-href" placeholder="product.html?id=… (automatic)"></label>
+            <div class="media-field">
+              <span class="field-label">Product image</span>
+              <div class="media-preview" id="productPreview"></div>
+              <label class="btn btn--ghost">Upload… <input type="file" id="productFile" accept="image/*" hidden></label>
+              <button class="btn btn--ghost" type="button" id="productClear">Remove</button>
+            </div>
+            <div class="studio-actions">
+              <button class="btn" type="button" id="saveProduct">Save product</button>
+              <button class="btn btn--ghost" type="button" id="deleteProduct">Delete</button>
+              <a class="btn btn--ghost" id="openProduct" href="#" target="_blank" rel="noopener">Open page ↗</a>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- text -->
+      <div class="studio-panel" id="panel-text" data-panel hidden>
+        <div class="panel-title"><span>Text</span><span>Headings &amp; labels</span></div>
+        <p class="tool-note">Rename text across the site. The key on the left is where it lives.</p>
+        <div class="text-list" id="textList"></div>
+        <div class="studio-actions">
+          <button class="btn" id="saveTexts" type="button">Save text</button>
+          <a class="btn btn--ghost" href="index.html" target="_blank" rel="noopener">Preview site ↗</a>
+        </div>
+      </div>
+
+      <!-- settings -->
+      <div class="studio-panel" id="panel-settings" data-panel hidden>
+        <div class="panel-title"><span>Security</span><span>This browser</span></div>
+        <form class="studio-grid" id="passForm">
+          <label class="field"><span class="field-label">New passphrase</span><input type="password" id="newPass" autocomplete="new-password"></label>
+          <label class="field"><span class="field-label">Again</span><input type="password" id="newPass2" autocomplete="new-password"></label>
+          <div class="studio-actions"><button class="btn" type="submit">Change passphrase</button></div>
+        </form>
+
+        <div class="panel-title"><span>Data</span><span>Saved in this browser</span></div>
+        <p class="tool-note">Edits live in your browser until you export them. To publish, export the file and replace <b>content.js</b> in the repo, then push.</p>
+        <div class="studio-actions">
+          <button class="btn" id="exportData" type="button">Export content.js ↓</button>
+          <label class="btn btn--ghost">Import… <input type="file" id="importData" accept=".js,.json,text/javascript,application/json" hidden></label>
+          <button class="btn btn--ghost" id="resetData" type="button">Reset to defaults</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="content.js"></script>
+  <script src="site.js"></script>
+  <script src="studio.js"></script>
+</body>
+</html>

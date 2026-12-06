@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <radialGradient id="bg" cx="30%" cy="20%" r="90%">
+      <stop offset="0" stop-color="#f6a15e"/>
+      <stop offset=".45" stop-color="#d95d39"/>
+      <stop offset="1" stop-color="#4a140c"/>
+    </radialGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f0c49a"/>
+      <stop offset="1" stop-color="#b96b3f"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b2320"/>
+      <stop offset="1" stop-color="#120e0c"/>
+    </linearGradient>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+  </defs>
+
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <circle cx="470" cy="150" r="130" fill="#f7b267" filter="url(#soft)" opacity=".75"/>
+  <circle cx="90" cy="470" r="170" fill="#7a2414" filter="url(#soft)" opacity=".8"/>
+  <circle cx="520" cy="480" r="120" fill="#2b0f08" filter="url(#soft)" opacity=".7"/>
+
+  <!-- shoulders + collar -->
+  <path d="M40 600 C 80 460 190 400 300 400 C 410 400 520 460 560 600 Z" fill="url(#shirt)"/>
+  <path d="M250 415 L300 470 L350 415" fill="none" stroke="#3d332e" stroke-width="10"/>
+
+  <!-- neck -->
+  <path d="M252 330 h96 v90 c0 30 -96 30 -96 0 z" fill="url(#skin)"/>
+
+  <!-- ears -->
+  <ellipse cx="176" cy="248" rx="20" ry="34" fill="url(#skin)"/>
+  <ellipse cx="424" cy="248" rx="20" ry="34" fill="url(#skin)"/>
+
+  <!-- head -->
+  <ellipse cx="300" cy="245" rx="118" ry="140" fill="url(#skin)"/>
+
+  <!-- hair -->
+  <path d="M170 250 C 150 110 230 55 300 55 C 380 55 455 115 430 255 C 420 190 385 130 300 130 C 220 130 185 190 170 250 Z" fill="#1b1310"/>
+  <path d="M175 245 C 165 180 195 135 245 120 C 215 160 205 205 205 250 Z" fill="#241a15"/>
+
+  <!-- brows -->
+  <path d="M235 225 q 20 -10 40 -2" fill="none" stroke="#3a2418" stroke-width="8" stroke-linecap="round"/>
+  <path d="M325 223 q 20 -8 40 2" fill="none" stroke="#3a2418" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- eyes -->
+  <ellipse cx="255" cy="250" rx="11" ry="7" fill="#2a1a12"/>
+  <ellipse cx="345" cy="250" rx="11" ry="7" fill="#2a1a12"/>
+
+  <!-- nose + mouth -->
+  <path d="M300 255 q -8 28 4 36" fill="none" stroke="#9c5a34" stroke-width="6" stroke-linecap="round"/>
+  <path d="M270 315 q 30 18 60 0" fill="none" stroke="#7d3f28" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- headphones -->
+  <path d="M160 240 C 145 105 455 105 440 240" fill="none" stroke="#221a16" stroke-width="24"/>
+  <rect x="140" y="225" width="52" height="96" rx="26" fill="#221a16"/>
+  <rect x="408" y="225" width="52" height="96" rx="26" fill="#221a16"/>
+  <rect x="152" y="245" width="28" height="56" rx="14" fill="#3a2c24"/>
+  <rect x="420" y="245" width="28" height="56" rx="14" fill="#3a2c24"/>
+
+  <!-- shirt graphic -->
+  <path d="M260 520 q 40 -25 80 0" fill="none" stroke="#6b5b50" stroke-width="8" stroke-linecap="round"/>
+</svg>
